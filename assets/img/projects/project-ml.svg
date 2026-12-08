@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#121821"/>
+  <g stroke="#243040" stroke-width="1"><path d="M40 0v360"/><path d="M120 0v360"/><path d="M200 0v360"/><path d="M280 0v360"/><path d="M360 0v360"/><path d="M440 0v360"/><path d="M520 0v360"/><path d="M600 0v360"/><path d="M0 40h640"/><path d="M0 120h640"/><path d="M0 200h640"/><path d="M0 280h640"/></g>
+  <g fill="#2dd4bf"><circle cx="220" cy="120" r="10"/><circle cx="220" cy="180" r="10"/><circle cx="220" cy="240" r="10"/><circle cx="320" cy="150" r="10"/><circle cx="320" cy="210" r="10"/><circle cx="420" cy="180" r="12"/></g><g stroke="#2dd4bf" stroke-opacity=".45" stroke-width="2"><path d="M220 120L320 150M220 120L320 210M220 180L320 150M220 180L320 210M220 240L320 150M220 240L320 210M320 150L420 180M320 210L420 180"/></g>
+  <text x="40" y="326" font-family="Menlo, Consolas, monospace" font-size="20" fill="#9aa7b4">// ml · nlp</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#121821"/>
+  <g stroke="#243040" stroke-width="1"><path d="M40 0v360"/><path d="M120 0v360"/><path d="M200 0v360"/><path d="M280 0v360"/><path d="M360 0v360"/><path d="M440 0v360"/><path d="M520 0v360"/><path d="M600 0v360"/><path d="M0 40h640"/><path d="M0 120h640"/><path d="M0 200h640"/><path d="M0 280h640"/></g>
+  <g fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linejoin="round"><rect x="170" y="130" width="80" height="80" rx="10"/><rect x="280" y="130" width="80" height="80" rx="10"/><rect x="390" y="130" width="80" height="80" rx="10"/><path d="M250 170h30M360 170h30" stroke-dasharray="6 6"/></g>
+  <text x="40" y="326" font-family="Menlo, Consolas, monospace" font-size="20" fill="#9aa7b4">// devops · cloud</text>
+</svg>

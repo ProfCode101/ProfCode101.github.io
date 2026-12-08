@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0b0f14"/>
+  <rect x="80" y="80" width="88" height="88" rx="20" fill="#2dd4bf"/>
+  <path d="M104 108h40M124 108v40" stroke="#04201c" stroke-width="10" stroke-linecap="round"/>
+  <text x="80" y="330" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="700" fill="#e6edf3">Tasnim</text>
+  <text x="80" y="410" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#2dd4bf">ML/NLP Engineer · DevOps &amp; Cloud</text>
+  <text x="80" y="540" font-family="Menlo, Consolas, monospace" font-size="30" fill="#9aa7b4">profcode101.github.io</text>
+</svg>
