@@ -1,40 +1,54 @@
 # profcode101.github.io
 
-My personal portfolio, written in plain HTML, CSS and vanilla JavaScript.
-There's no framework and no build step: GitHub Pages serves the repo root
-as-is from the `main` branch.
+Personal site of Tasnim Rahmatullah, written in plain HTML, CSS and vanilla
+JavaScript. There's no framework and no build step: GitHub Pages serves the
+repo root as-is from the `main` branch.
 
 Live: <https://profcode101.github.io/>
 
 ## Structure
 
 ```
-index.html            Page markup: hero, about, skills, contact, meta tags
+index.html            All page content: hero, summary, experience, case studies,
+                      leadership, contact, plus meta / Open Graph / JSON-LD tags
 404.html              Not-found page
-assets/css/style.css  All styles; theme colours are at the top
-assets/js/main.js     Projects + timeline data, and site behaviour
-assets/img/           Favicon, social preview image, project images
-assets/resume.pdf     Your resume (add this file)
+assets/css/style.css  All styles; design tokens (colours, type scale) at the top
+assets/js/main.js     Mobile menu, active-link highlight, copy-email, footer year
+assets/img/           Favicon and social preview image
+assets/resume.pdf     Resume (linked from the nav, hero area and contact section)
 .nojekyll             Tells GitHub Pages to skip Jekyll processing
 ```
 
 ## Editing content
 
-| What | Where |
+All content is static HTML in `index.html`, so it's indexed by search engines
+and renders without layout shift.
+
+| What | Where in `index.html` |
 |------|-------|
-| Projects | `projects` array at the top of `assets/js/main.js`. Each entry has `title`, `description`, `tags`, `github`, `live` and `image`. Use the tags `ML`, `DevOps` or `Web` so the filter buttons pick them up. Set `github` or `live` to `""` to hide that link. |
-| Experience & education | `timeline` array in `assets/js/main.js`. `type` is `"experience"` or `"education"`. |
-| Skills | The `<ul class="chips">` lists in the Skills section of `index.html`. |
-| About / hero text | Edit the text in `index.html`. |
-| Resume | Put your PDF at `assets/resume.pdf`. |
-| Accent colour | `--accent` / `--accent-strong` in `assets/css/style.css` (one set for dark, one for light). |
-| Social preview | `assets/img/og-image.svg`. Some platforms (LinkedIn, Facebook) ignore SVG, so for best results export a 1200×630 PNG and update the `og:image` / `twitter:image` tags. |
+| Headline / intro | `<section class="hero">` |
+| Competency cards | `#about`: the three `<article class="card competency">` blocks |
+| Jobs & education | `#experience`: each `<li class="timeline-item">` |
+| Case studies | `#case-studies`: each `<article class="card case">` has a kicker, title, `badges` list, links, and a Problem / Approach / Impact `<dl>` |
+| Leadership, certifications | `#leadership` |
+| Email / links | `#contact` (update `data-email` on the copy button too) |
 
-### Placeholders to find and replace
+Search the file for `TODO` to find spots where a metric, year or link would
+strengthen the page.
 
-- `YOUR_EMAIL`: your email address (used in `index.html`)
-- `YOUR_LINKEDIN_URL`: the full URL of your LinkedIn profile (used in `index.html`)
-- `PLACEHOLDER` and `20XX`: sample project descriptions and dates in `assets/js/main.js`
+### Design tokens
+
+At the top of `assets/css/style.css`:
+
+- `--accent` is the single accent colour (Deep Navy `#1E3A8A`). Swap in
+  Forest Slate `#0F4C5C` to change every CTA, link and marker.
+- `--step-*` is the type scale, and `--measure` (68ch) is the reading width.
+
+### Social preview
+
+`assets/img/og-image.svg` is the share card. LinkedIn and Facebook ignore SVG,
+so export it as a 1200×630 PNG (e.g. open it in a browser and screenshot, or
+use Figma) and update the `og:image` / `twitter:image` tags.
 
 ## Preview locally
 

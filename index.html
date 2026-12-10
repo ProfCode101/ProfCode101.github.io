@@ -1,203 +1,456 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tasnim | ML/NLP Engineer · DevOps & Cloud</title>
-  <meta name="description" content="Tasnim is a final-year CS student at BRAC University working on machine learning, NLP and knowledge distillation, with training in DevOps and cloud engineering.">
-  <meta name="author" content="Tasnim">
+  <title>Tasnim Rahmatullah | Product, Operations &amp; Technical Strategy</title>
+  <meta name="description" content="Tasnim Rahmatullah is a BRAC University Computer Science graduate who connects technical systems with business execution, with experience in client operations, sales and DevOps mentoring. Open to product, operations and strategy roles.">
+  <meta name="author" content="Tasnim Rahmatullah">
   <link rel="canonical" href="https://profcode101.github.io/">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0b0f14">
+  <meta name="theme-color" content="#FAFAFA">
+  <meta name="color-scheme" content="light">
 
   <!-- Open Graph -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://profcode101.github.io/">
-  <meta property="og:title" content="Tasnim | ML/NLP Engineer · DevOps & Cloud">
-  <meta property="og:description" content="Machine learning, NLP and cloud infrastructure. Projects, experience and contact.">
+  <meta property="og:site_name" content="Tasnim Rahmatullah">
+  <meta property="og:title" content="Tasnim Rahmatullah | Product, Operations &amp; Technical Strategy">
+  <meta property="og:description" content="Computer Science graduate connecting technical architecture with business strategy. Case studies, experience and contact.">
+  <!-- TODO: export a 1200×630 PNG (LinkedIn and Facebook ignore SVG) and point both image tags at it -->
   <meta property="og:image" content="https://profcode101.github.io/assets/img/og-image.svg">
-  <meta property="og:site_name" content="Tasnim">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tasnim Rahmatullah: Product, Operations and Technical Strategy">
+  <meta property="profile:first_name" content="Tasnim">
+  <meta property="profile:last_name" content="Rahmatullah">
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tasnim | ML/NLP Engineer · DevOps & Cloud">
-  <meta name="twitter:description" content="Machine learning, NLP and cloud infrastructure. Projects, experience and contact.">
+  <meta name="twitter:title" content="Tasnim Rahmatullah | Product, Operations &amp; Technical Strategy">
+  <meta name="twitter:description" content="Computer Science graduate connecting technical architecture with business strategy.">
   <meta name="twitter:image" content="https://profcode101.github.io/assets/img/og-image.svg">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
-  <!-- Set the theme before first paint to avoid a flash -->
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('theme');
-        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-        document.documentElement.setAttribute('data-theme', theme);
-      } catch (e) {}
-      document.documentElement.classList.add('js');
-    })();
-  </script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tasnim Rahmatullah",
+    "url": "https://profcode101.github.io/",
+    "jobTitle": "Product, Operations & Technical Strategy",
+    "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "BRAC University" },
+      { "@type": "School", "name": "Dhaka Residential Model College" }
+    ],
+    "knowsLanguage": ["Bengali", "English"],
+    "sameAs": [
+      "https://www.linkedin.com/in/tasnim-rahmatullah-88b585256/",
+      "https://github.com/ProfCode101"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <nav class="nav container" aria-label="Primary">
-      <a class="brand" href="#hero" aria-label="Tasnim, home">
-        <span class="brand-mark" aria-hidden="true">T</span><span class="brand-name">Tasnim</span>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">TR</span>
+        <span class="brand-name">Tasnim Rahmatullah</span>
       </a>
-
-      <div class="nav-actions">
-        <button class="icon-btn theme-toggle" type="button" aria-label="Dark theme" aria-pressed="true">
-          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="icon-btn nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-        </button>
-      </div>
 
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#case-studies">Case Studies</a></li>
+        <li><a href="#leadership">Leadership</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li class="nav-menu-cta">
+          <a class="btn btn-primary btn-block" href="assets/resume.pdf" download="Tasnim-Rahmatullah-Resume.pdf">Download Resume</a>
+        </li>
       </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm nav-resume" href="assets/resume.pdf" download="Tasnim-Rahmatullah-Resume.pdf">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download Resume
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="line-top" d="M4 7h16"/><path class="line-mid" d="M4 12h16"/><path class="line-bot" d="M4 17h16"/></svg>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
-    <!-- HERO -->
-    <section class="hero container" id="hero" aria-labelledby="hero-title">
-      <p class="terminal reveal" aria-hidden="true"><span class="prompt">$</span> train --distill &amp;&amp; deploy --cloud<span class="cursor"></span></p>
-      <h1 class="hero-title reveal" id="hero-title">Hi, I'm <span class="accent">Tasnim</span>.</h1>
-      <p class="hero-headline reveal">ML/NLP Engineer · DevOps &amp; Cloud</p>
-      <p class="hero-tagline reveal">I build language models that are smaller and faster, and the infrastructure that ships them.</p>
-      <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="#projects">View Projects</a>
-        <a class="btn btn-outline" href="assets/resume.pdf" download>
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-          Download Resume
-        </a>
-        <a class="btn btn-ghost" href="#contact">Contact</a>
-      </div>
-    </section>
 
-    <!-- ABOUT -->
-    <section class="section container" id="about" aria-labelledby="about-title">
-      <h2 class="section-title reveal" id="about-title"><span class="section-num">01</span> About</h2>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I'm a final-year Computer Science student at <strong>BRAC University</strong> in Dhaka, working on machine learning and natural language processing.</p>
-          <p>My thesis research focuses on <strong>knowledge distillation</strong>: training compact student models that keep most of a large model's accuracy at a fraction of the cost. Alongside ML, I'm training in <strong>DevOps and cloud engineering</strong> so the models I build can actually reach production.</p>
-          <p>I also mentor students in Python and data science. Before CS, I was a runner-up at the national biology olympiad, which is where I first got hooked on understanding complex systems.</p>
+    <!-- ===== HERO ===== -->
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow">B.Sc. Computer Science &amp; Engineering · BRAC University</p>
+      <h1 class="hero-title" id="hero-title">Computer Science graduate bridging technical architecture with business strategy.</h1>
+      <p class="hero-sub">I turn complex systems into clear decisions: scoping products, aligning stakeholders and owning outcomes end to end. I've run international client operations, mentored 400+ students worldwide, and I'm ready to bring that to product, operations and strategy teams.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#case-studies">View Case Studies</a>
+        <a class="btn btn-outline" href="#contact">Get in Touch</a>
+      </div>
+
+      <dl class="hero-facts">
+        <div>
+          <dt>Currently</dt>
+          <dd>Supporting Mentor &amp; client lead, bongoDev</dd>
         </div>
-        <ul class="facts reveal" aria-label="Quick facts">
-          <li><span class="fact-label">Based in</span> Dhaka, Bangladesh</li>
-          <li><span class="fact-label">Studying</span> B.Sc. CS, BRAC University</li>
-          <li><span class="fact-label">Research</span> Knowledge distillation for NLP</li>
-          <li><span class="fact-label">Learning</span> DevOps &amp; cloud engineering</li>
-          <li><span class="fact-label">Mentoring</span> Python &amp; data science</li>
-        </ul>
+        <div>
+          <dt>Focus</dt>
+          <dd>Product · Operations · Technical strategy</dd>
+        </div>
+        <div>
+          <dt>Based in</dt>
+          <dd>Dhaka, Bangladesh</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ===== EXECUTIVE SUMMARY ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">Executive Summary</p>
+          <h2 id="about-title">Engineer by training, operator by practice.</h2>
+          <p class="lead">I studied how systems are built; my work since has been about making them useful to people. At bongoDev I moved from teaching DevOps to running sales for international clients when the business needed it. In my projects I start from the user's problem and the business model, then design the system to fit. I'm a national debate champion, so I'm comfortable explaining trade-offs to people who don't write code.</p>
+        </header>
+
+        <div class="grid-3">
+          <article class="card competency">
+            <span class="competency-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            </span>
+            <h3>Technical Fluency</h3>
+            <p>Systems thinking grounded in hands-on engineering across the software lifecycle.</p>
+            <ul class="checklist">
+              <li>Cloud &amp; DevOps: AWS, Docker, Kubernetes, Linux</li>
+              <li>Data &amp; AI: SQL, Python, RAG pipelines with LangChain</li>
+              <li>Foundations: algorithms, databases, machine learning</li>
+            </ul>
+          </article>
+
+          <article class="card competency">
+            <span class="competency-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><path d="M15 8h3v3"/></svg>
+            </span>
+            <h3>Strategic Execution</h3>
+            <p>Moving from a problem statement to a scoped, viable plan that people can act on.</p>
+            <ul class="checklist">
+              <li>Business models and incentive design</li>
+              <li>Requirements, system analysis &amp; roadmapping</li>
+              <li>Client journeys from first contact to retention</li>
+            </ul>
+          </article>
+
+          <article class="card competency">
+            <span class="competency-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 5a3 3 0 0 1 0 6M21 20a6 6 0 0 0-4-5.6"/></svg>
+            </span>
+            <h3>Leadership &amp; Communication</h3>
+            <p>Translating technical trade-offs into business outcomes for any audience.</p>
+            <ul class="checklist">
+              <li>Mentored 400+ students worldwide</li>
+              <li>Client relationships in the US, Canada &amp; Australia</li>
+              <li>National Champion, RDS National Debate Championship</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- SKILLS: edit the <li> items in each card -->
-    <section class="section container" id="skills" aria-labelledby="skills-title">
-      <h2 class="section-title reveal" id="skills-title"><span class="section-num">02</span> Skills</h2>
-      <div class="skills-grid">
-        <article class="card skill-card reveal">
-          <h3>Languages</h3>
-          <ul class="chips">
-            <li>Python</li><li>C++</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>Bash</li>
-          </ul>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>ML / NLP</h3>
-          <ul class="chips">
-            <li>PyTorch</li><li>Hugging Face</li><li>scikit-learn</li><li>Knowledge Distillation</li><li>Transformers</li><li>pandas / NumPy</li>
-          </ul>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>Backend</h3>
-          <ul class="chips">
-            <li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>PostgreSQL</li><li>Redis</li>
-          </ul>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>DevOps / Cloud</h3>
-          <ul class="chips">
-            <li>Docker</li><li>Kubernetes</li><li>AWS</li><li>Terraform</li><li>GitHub Actions</li><li>Linux</li>
-          </ul>
-        </article>
-        <article class="card skill-card reveal">
-          <h3>Tools</h3>
-          <ul class="chips">
-            <li>Git</li><li>Jupyter</li><li>VS Code</li><li>Weights &amp; Biases</li><li>Prometheus / Grafana</li>
-          </ul>
-        </article>
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">Experience</p>
+          <h2 id="experience-title">Professional experience &amp; education</h2>
+        </header>
+
+        <div class="split">
+          <div>
+            <h3 class="subhead">Professional</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <p class="timeline-meta"><time datetime="2025-06">Jun 2025</time> – Present · Mirpur, Dhaka</p>
+                <h4>Supporting Mentor, DevOps Engineering Course</h4>
+                <p class="timeline-org">bongoDev</p>
+                <ul>
+                  <li>Mentored and taught DevOps to <strong>400+ students worldwide</strong>, breaking down complex technical concepts for learners at different levels.</li>
+                  <li>Stepped in to <strong>manage the sales department</strong> when the team struggled to explain courses to international clients.</li>
+                  <li>Owned client relationships in the <strong>US, Canada and Australia</strong> across the full journey: product explanation, onboarding, documentation and after-purchase support.</li>
+                  <li>Kept conversion rates high while giving clients a smooth experience from first contact to after purchase.</li>
+                  <!-- TODO: add a conversion rate or revenue figure if you can share one -->
+                </ul>
+              </li>
+              <li class="timeline-item">
+                <p class="timeline-meta"><time datetime="2022">2022</time> – <time datetime="2023">2023</time> · Sher-e-Bangla Nagar, Dhaka</p>
+                <h4>IT Consultant</h4>
+                <p class="timeline-org">Monstera</p>
+                <ul>
+                  <li>Owned the website of an indoor agricultural architecture design company and developed new features for it.</li>
+                  <!-- TODO: add a business result (e.g. enquiries, page speed, features shipped) -->
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="subhead">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <p class="timeline-meta"><time datetime="2022">2022</time> – <time datetime="2026">2026</time> · Dhaka</p>
+                <h4>B.Sc. in Computer Science and Engineering</h4>
+                <p class="timeline-org">BRAC University</p>
+                <ul>
+                  <li>Coursework: Database Systems, Algorithms, Data Structures, Artificial Intelligence, Machine Learning, System Analysis and Design.</li>
+                  <li>Thesis research on knowledge distillation for NLP models.</li>
+                </ul>
+              </li>
+              <li class="timeline-item">
+                <p class="timeline-meta"><time datetime="2011">2011</time> – <time datetime="2021">2021</time> · Dhaka</p>
+                <h4>SSC &amp; HSC</h4>
+                <p class="timeline-org">Dhaka Residential Model College</p>
+              </li>
+            </ol>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- PROJECTS: rendered from the `projects` array in assets/js/main.js -->
-    <section class="section container" id="projects" aria-labelledby="projects-title">
-      <h2 class="section-title reveal" id="projects-title"><span class="section-num">03</span> Projects</h2>
-      <div class="filters reveal" role="group" aria-label="Filter projects by tag">
-        <button type="button" class="filter-btn" data-filter="All" aria-pressed="true">All</button>
-        <button type="button" class="filter-btn" data-filter="ML" aria-pressed="false">ML</button>
-        <button type="button" class="filter-btn" data-filter="DevOps" aria-pressed="false">DevOps</button>
-        <button type="button" class="filter-btn" data-filter="Web" aria-pressed="false">Web</button>
-      </div>
-      <p class="sr-only" id="project-status" aria-live="polite"></p>
-      <div class="projects-grid" id="projects-grid">
-        <noscript><p>Enable JavaScript to see projects, or visit <a href="https://github.com/ProfCode101">github.com/ProfCode101</a>.</p></noscript>
+    <!-- ===== CASE STUDIES ===== -->
+    <section class="section" id="case-studies" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">Selected Case Studies</p>
+          <h2 id="cases-title">Problems I've owned, and what changed</h2>
+          <p class="lead">Each case follows the same structure: the business problem, how I approached it, and the operational result.</p>
+        </header>
+
+        <div class="cases">
+          <!-- Case 01 -->
+          <article class="card case" aria-labelledby="case-1-title">
+            <div class="case-aside">
+              <p class="case-kicker">Case 01 · Operations &amp; Client Growth</p>
+              <h3 id="case-1-title">Rebuilding the international sales journey at bongoDev</h3>
+              <ul class="badges" aria-label="Key results">
+                <li>400+ students mentored</li>
+                <li>3 international markets</li>
+                <li>End-to-end client ownership</li>
+              </ul>
+            </div>
+            <dl class="case-body">
+              <div>
+                <dt>Problem</dt>
+                <dd>The sales team struggled to explain a technical DevOps curriculum to prospects in the US, Canada and Australia, putting conversions and the client experience at risk.</dd>
+              </div>
+              <div>
+                <dt>Approach</dt>
+                <dd>I moved from mentoring into running sales, translated the technical curriculum into plain language for non-technical buyers, and took ownership of every step: product explanation, onboarding, documentation and after-purchase support.</dd>
+              </div>
+              <div>
+                <dt>Impact</dt>
+                <dd>Conversion rates stayed high and international clients had a single point of contact from first call to after purchase, while I kept supporting 400+ learners on the technical side.</dd>
+                <!-- TODO: add a before/after conversion or revenue metric if available -->
+              </div>
+            </dl>
+          </article>
+
+          <!-- Case 02 -->
+          <article class="card case" aria-labelledby="case-2-title">
+            <div class="case-aside">
+              <p class="case-kicker">Case 02 · Product &amp; Business Model</p>
+              <h3 id="case-2-title">GIG: a verified marketplace for short paid tasks</h3>
+              <ul class="badges" aria-label="Key results">
+                <li>Escrow revenue model</li>
+                <li>Identity-verified workers</li>
+                <li>2026</li>
+                <!-- TODO: add team size, e.g. "Led a 4-person team" -->
+              </ul>
+              <p class="case-links">
+                <a href="https://github.com/ProfCode101/GIG" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repository for GIG (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+                <!-- TODO: add Live Demo / Architecture Brief links when available -->
+              </p>
+            </div>
+            <dl class="case-body">
+              <div>
+                <dt>Problem</dt>
+                <dd>Clients with tasks lasting a few hours to a day have no trusted place to hire. They can't verify who they're hiring, and workers risk not being paid.</dd>
+              </div>
+              <div>
+                <dt>Approach</dt>
+                <dd>As the final project for System Analysis and Design, I designed trust into the product: face and NID/passport verification, two-way reviews, and contact details hidden until a worker is accepted.</dd>
+              </div>
+              <div>
+                <dt>Impact</dt>
+                <dd>A defined business model: escrow payment released on client confirmation, minus a platform commission. Both sides are protected, incentives line up, and the platform has a clear revenue stream.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Case 03 -->
+          <article class="card case" aria-labelledby="case-3-title">
+            <div class="case-aside">
+              <p class="case-kicker">Case 03 · AI &amp; User Experience</p>
+              <h3 id="case-3-title">BokuBot: an AI assistant for university students</h3>
+              <ul class="badges" aria-label="Key results">
+                <li>GPT-4o + RAG</li>
+                <li>User-problem first</li>
+                <li>2024</li>
+                <!-- TODO: add a usage metric, e.g. questions answered or students served -->
+              </ul>
+              <p class="case-links">
+                <a href="https://github.com/ProfCode101/BokuBot" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repository for BokuBot (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+                <!-- TODO: add Live Demo link if deployed -->
+              </p>
+            </div>
+            <dl class="case-body">
+              <div>
+                <dt>Problem</dt>
+                <dd>Students struggled to find basic answers on an outdated university website, and the information they needed was hard to reach.</dd>
+              </div>
+              <div>
+                <dt>Approach</dt>
+                <dd>I started from the student pain point rather than the technology, then built a chatbot on OpenAI GPT-4o with LangChain and retrieval-augmented generation (RAG) so answers are grounded in university content.</dd>
+              </div>
+              <div>
+                <dt>Impact</dt>
+                <dd>A scattered website became one conversational entry point that students could ask directly, with answers drawn from the university's own information.</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE & EDUCATION: rendered from the `timeline` array in assets/js/main.js -->
-    <section class="section container" id="experience" aria-labelledby="experience-title">
-      <h2 class="section-title reveal" id="experience-title"><span class="section-num">04</span> Experience &amp; Education</h2>
-      <ol class="timeline" id="timeline"></ol>
+    <!-- ===== LEADERSHIP ===== -->
+    <section class="section section-alt" id="leadership" aria-labelledby="leadership-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">Leadership</p>
+          <h2 id="leadership-title">Leadership, recognition &amp; credentials</h2>
+        </header>
+
+        <div class="split">
+          <div>
+            <h3 class="subhead">Leadership &amp; activities</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <p class="timeline-meta">National Champion<!-- TODO: add year --></p>
+                <h4>RDS National Debate Championship</h4>
+                <ul>
+                  <li>Won the national title, building skills in structured argument, quick thinking and public speaking that I now use with clients and stakeholders.</li>
+                </ul>
+              </li>
+              <li class="timeline-item">
+                <p class="timeline-meta">Runner-up<!-- TODO: add year --></p>
+                <h4>National Biology Olympiad</h4>
+                <ul>
+                  <li>Placed runner-up nationally. This is where I first got hooked on understanding complex systems.</li>
+                </ul>
+              </li>
+              <li class="timeline-item">
+                <p class="timeline-meta"><time datetime="2025-06">2025</time> – Present</p>
+                <h4>Mentor to 400+ students</h4>
+                <ul>
+                  <li>Coach learners worldwide through bongoDev's DevOps course, adapting explanations to each person's level.</li>
+                </ul>
+              </li>
+              <!-- TODO: add university clubs, student governance or volunteer roles -->
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="subhead">Certifications</h3>
+            <ul class="credentials">
+              <li>
+                <span class="credential-name">DevOps &amp; Cloud Engineering</span>
+                <span class="credential-meta">bongoDev · 2025 – 2026</span>
+              </li>
+              <li>
+                <span class="credential-name">AI+ Prompt Engineer Level 1</span>
+                <span class="credential-meta">AICERTs · 2025</span>
+              </li>
+              <li>
+                <span class="credential-name">Python for Data Science &amp; ML Bootcamp</span>
+                <span class="credential-meta">Udemy · 2025</span>
+              </li>
+            </ul>
+
+            <h3 class="subhead">Languages</h3>
+            <ul class="credentials">
+              <li>
+                <span class="credential-name">Bengali</span>
+                <span class="credential-meta">Native</span>
+              </li>
+              <li>
+                <span class="credential-name">English</span>
+                <span class="credential-meta">Fluent</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section container contact" id="contact" aria-labelledby="contact-title">
-      <h2 class="section-title reveal" id="contact-title"><span class="section-num">05</span> Contact</h2>
-      <p class="contact-lead reveal">Open to internships, research collaborations and ML/infra roles. The fastest way to reach me is email.</p>
-      <ul class="contact-links reveal">
-        <li>
-          <a class="contact-link" href="mailto:tasnimdrmc6461@gmail.com">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span><span class="contact-label">Email</span>tasnimdrmc6461@gmail.com</span>
-          </a>
-        </li>
-        <li>
-          <a class="contact-link" href="https://www.linkedin.com/in/tasnim-rahmatullah-88b585256/" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
-            <span><span class="contact-label">LinkedIn</span>Connect with me<span class="sr-only"> (opens in a new tab)</span></span>
-          </a>
-        </li>
-        <li>
-          <a class="contact-link" href="https://github.com/ProfCode101" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-            <span><span class="contact-label">GitHub</span>@ProfCode101<span class="sr-only"> (opens in a new tab)</span></span>
-          </a>
-        </li>
-      </ul>
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Let's talk about where I can add value.</h2>
+          <p class="lead">I'm open to roles in product management, technical program management, operations and strategy. Email is the fastest way to reach me.</p>
+
+          <div class="email-row">
+            <a class="email-address" href="mailto:tasnimdrmc6461@gmail.com">tasnimdrmc6461@gmail.com</a>
+            <button class="btn btn-outline btn-sm copy-email" type="button" data-email="tasnimdrmc6461@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>
+              <span class="copy-label">Copy email</span>
+            </button>
+            <span class="sr-only" role="status" aria-live="polite" id="copy-status"></span>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <a href="https://www.linkedin.com/in/tasnim-rahmatullah-88b585256/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+                LinkedIn<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/ProfCode101" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                GitHub<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/resume.pdf" download="Tasnim-Rahmatullah-Resume.pdf">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15l3 3 3-3"/></svg>
+                Resume (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Tasnim. Built with plain HTML, CSS &amp; JS.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
+      <p>&copy; <span id="year">2026</span> Tasnim Rahmatullah · Dhaka, Bangladesh</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </body>
